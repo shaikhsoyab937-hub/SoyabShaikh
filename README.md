@@ -76,8 +76,7 @@ programs in C, C++ and Java.
 ## 🤝 Connect With Me
 
 <p>
-<a href="[https://www.linkedin.com/in/soyab-shaikh-961783415?utm_source=share_via&utm_content=profile&utm_medium=member_android
- ]">
+<a href="https://www.linkedin.com/in/soyab-shaikh-961783415?utm_source=share_via&utm_content=profile&utm_medium=member_android">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/shaikhsoyab937-hub">
